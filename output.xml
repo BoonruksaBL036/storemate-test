@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-03-04T04:27:06.564359" rpa="false" schemaversion="5">
+<suite id="s1" name="Showproduct Test" source="C:\Users\USER\Desktop\storemate-test\tests\showproduct_test.robot">
+<test id="s1-t1" name="User Can Open Home Page" line="5">
+<kw name="Open Browser To Home Page" owner="showproduct_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-04T04:27:06.841300" level="INFO">Opening browser 'chrome' to base url 'https://storemate-final.vercel.app/'.</msg>
+<arg>${SERVER}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-04T04:27:06.841017" elapsed="1.495064"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=soap-section</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-04T04:27:08.336615" elapsed="0.392685"/>
+</kw>
+<status status="PASS" start="2026-03-04T04:27:06.840274" elapsed="1.889171"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-04T04:27:18.730425" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-04T04:27:08.729705" elapsed="10.000837"/>
+</kw>
+<status status="PASS" start="2026-03-04T04:27:06.839504" elapsed="11.891322"/>
+</test>
+<status status="PASS" start="2026-03-04T04:27:06.566383" elapsed="12.165167"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Showproduct Test" id="s1" pass="1" fail="0" skip="0">Showproduct Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
